@@ -1,74 +1,28 @@
 {
  "geoms": {
- "geom1_hline_curve": {
- "geom": "hline",
-"classed": "geom1_hline_curve",
+ "geom1_rect_func": {
+ "geom": "rect",
+"classed": "geom1_rect_func",
 "aes": {
-"yintercept": "yintercept"
-},
-"params": {
- "na.rm": false,
-"na.rm": false,
-"linetype": "dashed" 
-},
-"types": {
-"yintercept": "numeric",
-"PANEL": "integer",
-"group": "character"
-},
-"chunk_order": [],
-"nest_order": [],
-"subset_order": [],
-"chunks": 1,
-"total": 1 
-},
-"geom2_line_curve": {
- "geom": "line",
-"classed": "geom2_line_curve",
-"aes": {
-"x": "x",
-"y": "y"
-},
-"params": {
- "na.rm": false,
-"na.rm": false 
-},
-"types": {
-"y": "numeric",
-"x": "numeric",
-"PANEL": "integer",
-"group": "character"
-},
-"chunk_order": [],
-"nest_order": [],
-"subset_order": [],
-"chunks": 1,
-"total": 1 
-},
-"geom3_segment_curve": {
- "geom": "segment",
-"classed": "geom3_segment_curve",
-"aes": {
-"x": "a",
-"y": "0",
-"xend": "b",
-"yend": "0",
+"xmin": "a",
+"xmax": "b",
+"ymin": "-Inf",
+"ymax": "Inf",
 "showSelected1": "iter"
 },
 "params": {
- "lineend": "butt",
+ "na.rm": false,
 "na.rm": false,
-"na.rm": false,
-"colour": "#047857",
-"size":        2,
+"fill": "#047857",
+"alpha":     0.12,
 "showSelected": "iter",
 "help_showSelected": "iter" 
 },
 "types": {
-"y": "numeric",
-"yend": "numeric",
-"x": "numeric",
-"xend": "numeric",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric",
 "showSelected1": "integer",
 "PANEL": "integer",
 "group": "character"
@@ -83,9 +37,151 @@
 "chunks": 1,
 "total": 1 
 },
-"geom4_point_curve": {
+"geom2_hline_func": {
+ "geom": "hline",
+"classed": "geom2_hline_func",
+"aes": {
+"yintercept": "yintercept"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"linetype": "dashed",
+"colour": "#52525B" 
+},
+"types": {
+"yintercept": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom3_line_func": {
+ "geom": "line",
+"classed": "geom3_line_func",
+"aes": {
+"x": "x",
+"y": "y"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#18181B",
+"size":      0.8 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom4_vline_func": {
+ "geom": "vline",
+"classed": "geom4_vline_func",
+"aes": {
+"xintercept": "a",
+"showSelected1": "iter"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#71717A",
+"linetype": "dotted",
+"showSelected": "iter",
+"help_showSelected": "iter" 
+},
+"types": {
+"xintercept": "numeric",
+"showSelected1": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom5_vline_func": {
+ "geom": "vline",
+"classed": "geom5_vline_func",
+"aes": {
+"xintercept": "b",
+"showSelected1": "iter"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#18181B",
+"linetype": "dotted",
+"showSelected": "iter",
+"help_showSelected": "iter" 
+},
+"types": {
+"xintercept": "numeric",
+"showSelected1": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom6_vline_func": {
+ "geom": "vline",
+"classed": "geom6_vline_func",
+"aes": {
+"xintercept": "mid",
+"showSelected1": "iter"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#047857",
+"linetype": "solid",
+"alpha":      0.6,
+"showSelected": "iter",
+"help_showSelected": "iter" 
+},
+"types": {
+"xintercept": "numeric",
+"showSelected1": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom7_point_func": {
  "geom": "point",
-"classed": "geom4_point_curve",
+"classed": "geom7_point_func",
 "aes": {
 "x": "x",
 "y": "y",
@@ -96,16 +192,16 @@
 "params": {
  "na.rm": false,
 "na.rm": false,
-"size":        3,
+"size":      3.5,
 "showSelected": [ "iter", "type" ],
 "help_showSelected": [ "iter", "type" ] 
 },
 "types": {
 "colour": "rgb",
-"y": "numeric",
 "x": "numeric",
+"y": "numeric",
 "showSelected1": "integer",
-"showSelected2": "character",
+"showSelected2": "factor",
 "PANEL": "integer",
 "group": "character",
 "fill": "rgb"
@@ -122,9 +218,70 @@
 "chunks": 1,
 "total": 1 
 },
-"geom5_tallrect_error": {
+"geom8_text_func": {
+ "geom": "text",
+"classed": "geom8_text_func",
+"aes": {
+"x": "0.7",
+"y": "6.2",
+"label": "sprintf(\"iter %d  |  mid = %.4f  |  f(mid) = %.4f\", iter, mid, f_mid)",
+"showSelected1": "iter"
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"colour": "#18181B",
+"size":        5,
+"showSelected": "iter",
+"help_showSelected": "iter",
+"anchor": "start" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"label": "character",
+"showSelected1": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom9_hline_error": {
+ "geom": "hline",
+"classed": "geom9_hline_error",
+"aes": {
+"yintercept": "yintercept"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"linetype": "dashed",
+"colour": "#A1A1AA" 
+},
+"types": {
+"yintercept": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom10_tallrect_error": {
  "geom": "tallrect",
-"classed": "geom5_tallrect_error",
+"classed": "geom10_tallrect_error",
 "aes": {
 "xmin": "iter - 0.4",
 "xmax": "iter + 0.4",
@@ -150,16 +307,17 @@
 "chunks": 1,
 "total": 1 
 },
-"geom6_line_error": {
+"geom11_line_error": {
  "geom": "line",
-"classed": "geom6_line_error",
+"classed": "geom11_line_error",
 "aes": {
 "x": "iter",
-"y": "err"
+"y": "abs_err"
 },
 "params": {
  "na.rm": false,
-"na.rm": false 
+"na.rm": false,
+"colour": "#18181B" 
 },
 "types": {
 "x": "numeric",
@@ -173,12 +331,12 @@
 "chunks": 1,
 "total": 1 
 },
-"geom7_point_error": {
+"geom12_point_error": {
  "geom": "point",
-"classed": "geom7_point_error",
+"classed": "geom12_point_error",
 "aes": {
 "x": "iter",
-"y": "err",
+"y": "abs_err",
 "clickSelects": "iter"
 },
 "params": {
@@ -201,11 +359,143 @@
 "subset_order": [],
 "chunks": 1,
 "total": 1 
+},
+"geom13_hline_width": {
+ "geom": "hline",
+"classed": "geom13_hline_width",
+"aes": {
+"yintercept": "yintercept"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"linetype": "dashed",
+"colour": "#A1A1AA" 
+},
+"types": {
+"yintercept": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom14_tallrect_width": {
+ "geom": "tallrect",
+"classed": "geom14_tallrect_width",
+"aes": {
+"xmin": "iter - 0.4",
+"xmax": "iter + 0.4",
+"clickSelects": "iter"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"alpha":      0.2,
+"clickSelects": "iter",
+"help_clickSelects": "iter" 
+},
+"types": {
+"xmin": "numeric",
+"xmax": "numeric",
+"clickSelects": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom15_ribbon_width": {
+ "geom": "ribbon",
+"classed": "geom15_ribbon_width",
+"aes": {
+"x": "iter",
+"ymin": "0",
+"ymax": "width"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "#047857",
+"alpha":     0.15 
+},
+"types": {
+"x": "numeric",
+"ymin": "numeric",
+"ymax": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom16_line_width": {
+ "geom": "line",
+"classed": "geom16_line_width",
+"aes": {
+"x": "iter",
+"y": "width"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#047857",
+"size":      0.8 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom17_point_width": {
+ "geom": "point",
+"classed": "geom17_point_width",
+"aes": {
+"x": "iter",
+"y": "width",
+"clickSelects": "iter"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#18181B",
+"size":        3,
+"clickSelects": "iter",
+"help_clickSelects": "iter" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"clickSelects": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
 } 
 },
 "time": {
  "variable": "iter",
-"ms":     1000,
+"ms":      900,
 "sequence": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12" ] 
 },
 "selectors": {
@@ -217,7 +507,7 @@
 "selected": [ "a", "b", "mid" ],
 "levels": [ "a", "b", "mid" ],
 "update": [
- "geom4_point_curve" 
+ "geom7_point_func" 
 ] 
 },
 "iter": {
@@ -228,15 +518,21 @@
 "selected": "1",
 "levels": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12" ],
 "update": [
- "geom3_segment_curve",
-"geom4_point_curve",
-"geom5_tallrect_error",
-"geom7_point_error" 
+ "geom1_rect_func",
+"geom4_vline_func",
+"geom5_vline_func",
+"geom6_vline_func",
+"geom7_point_func",
+"geom8_text_func",
+"geom10_tallrect_error",
+"geom12_point_error",
+"geom14_tallrect_width",
+"geom17_point_width" 
 ] 
 } 
 },
 "plots": {
- "curve": {
+ "func": {
  "panel_margin_lines":     0.27,
 "legend": {
  "type": {
@@ -251,23 +547,23 @@
 "title_size": "12pt",
 "entries": [
  {
- "pointcolour": "#52525B",
+ "pointcolour": "#71717A",
 "pointshape":       19,
-"pointsize":        3,
+"pointsize":      3.5,
 "pointstroke":      0.5,
 "label": "a" 
 },
 {
  "pointcolour": "#18181B",
 "pointshape":       19,
-"pointsize":        3,
+"pointsize":      3.5,
 "pointstroke":      0.5,
 "label": "b" 
 },
 {
  "pointcolour": "#047857",
 "pointshape":       19,
-"pointsize":        3,
+"pointsize":      3.5,
 "pointstroke":      0.5,
 "label": "mid" 
 } 
@@ -329,7 +625,8 @@
      -2.5,
        0,
      2.5,
-       5 
+       5,
+     7.5 
 ] 
 ] 
 } 
@@ -349,7 +646,8 @@
      1.5,
        2,
      2.5,
-       3 
+       3,
+     3.5 
 ] 
 ],
 "y": [
@@ -362,7 +660,8 @@
      2.5,
     3.75,
        5,
-    6.25 
+    6.25,
+     7.5 
 ] 
 ] 
 } 
@@ -380,22 +679,24 @@
 "2",
 "3" 
 ],
-"xrange": [   -0.685,    3.385 ],
+"xrange": [   -0.695,    3.595 ],
 "xline": false,
 "xticks": true,
 "y": [
      -2.5,
        0,
      2.5,
-       5 
+       5,
+     7.5 
 ],
 "ylab": [
  "-2.5",
 "0.0",
 "2.5",
-"5.0" 
+"5.0",
+"7.5" 
 ],
-"yrange": [   -4.512,    6.752 ],
+"yrange": [   -4.578,    8.138 ],
 "yline": false,
 "yticks": true 
 },
@@ -419,7 +720,8 @@
  "-2.5",
 "0.0",
 "2.5",
-"5.0" 
+"5.0",
+"7.5" 
 ],
 "title": "Bisection method: f(x) = x^2 - 4",
 "title_size": "14.4pt",
@@ -433,10 +735,14 @@
 "last_in_row": null 
 },
 "geoms": [
- "geom1_hline_curve",
-"geom2_line_curve",
-"geom3_segment_curve",
-"geom4_point_curve" 
+ "geom1_rect_func",
+"geom2_hline_func",
+"geom3_line_func",
+"geom4_vline_func",
+"geom5_vline_func",
+"geom6_vline_func",
+"geom7_point_func",
+"geom8_text_func" 
 ] 
 },
 "error": {
@@ -603,7 +909,7 @@
 "1.0",
 "1.5" 
 ],
-"yrange": [ -0.08647455, 1.837451 ],
+"yrange": [   -0.088,    1.848 ],
 "yline": false,
 "yticks": true 
 },
@@ -649,9 +955,226 @@
 "last_in_row": null 
 },
 "geoms": [
- "geom5_tallrect_error",
-"geom6_line_error",
-"geom7_point_error" 
+ "geom9_hline_error",
+"geom10_tallrect_error",
+"geom11_line_error",
+"geom12_point_error" 
+] 
+},
+"width": {
+ "panel_margin_lines":     0.27,
+"legend": {},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12 
+] 
+],
+"y": [
+ [
+        0,
+       1,
+       2,
+       3 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+      0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3,
+     3.5,
+       4,
+     4.5,
+       5,
+     5.5,
+       6,
+     6.5,
+       7,
+     7.5,
+       8,
+     8.5,
+       9,
+     9.5,
+      10,
+    10.5,
+      11,
+    11.5,
+      12,
+    12.5 
+] 
+],
+"y": [
+ [
+        0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+        1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12 
+],
+"xlab": [
+ "1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12" 
+],
+"xrange": [     0.01,    12.99 ],
+"xline": false,
+"xticks": true,
+"y": [
+        0,
+       1,
+       2,
+       3 
+],
+"ylab": [
+ "0",
+"1",
+"2",
+"3" 
+],
+"yrange": [    -0.16,     3.36 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "Iteration",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "Width (b - a)",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12" 
+],
+"ylabs": [
+ "0",
+"1",
+"2",
+"3" 
+],
+"title": "Bracket width (b - a) by iteration",
+"title_size": "14.4pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom13_hline_width",
+"geom14_tallrect_width",
+"geom15_ribbon_width",
+"geom16_line_width",
+"geom17_point_width" 
 ] 
 } 
 },
