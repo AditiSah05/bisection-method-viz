@@ -1,0 +1,660 @@
+{
+ "geoms": {
+ "geom1_hline_curve": {
+ "geom": "hline",
+"classed": "geom1_hline_curve",
+"aes": {
+"yintercept": "yintercept"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"linetype": "dashed" 
+},
+"types": {
+"yintercept": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom2_line_curve": {
+ "geom": "line",
+"classed": "geom2_line_curve",
+"aes": {
+"x": "x",
+"y": "y"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false 
+},
+"types": {
+"y": "numeric",
+"x": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom3_segment_curve": {
+ "geom": "segment",
+"classed": "geom3_segment_curve",
+"aes": {
+"x": "a",
+"y": "0",
+"xend": "b",
+"yend": "0",
+"showSelected1": "iter"
+},
+"params": {
+ "lineend": "butt",
+"na.rm": false,
+"na.rm": false,
+"colour": "#047857",
+"size":        2,
+"showSelected": "iter",
+"help_showSelected": "iter" 
+},
+"types": {
+"y": "numeric",
+"yend": "numeric",
+"x": "numeric",
+"xend": "numeric",
+"showSelected1": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom4_point_curve": {
+ "geom": "point",
+"classed": "geom4_point_curve",
+"aes": {
+"x": "x",
+"y": "y",
+"colour": "type",
+"showSelected1": "iter",
+"showSelected2": "type"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        3,
+"showSelected": [ "iter", "type" ],
+"help_showSelected": [ "iter", "type" ] 
+},
+"types": {
+"colour": "rgb",
+"y": "numeric",
+"x": "numeric",
+"showSelected1": "integer",
+"showSelected2": "character",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb"
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom5_tallrect_error": {
+ "geom": "tallrect",
+"classed": "geom5_tallrect_error",
+"aes": {
+"xmin": "iter - 0.4",
+"xmax": "iter + 0.4",
+"clickSelects": "iter"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"alpha":      0.2,
+"clickSelects": "iter",
+"help_clickSelects": "iter" 
+},
+"types": {
+"xmin": "numeric",
+"xmax": "numeric",
+"clickSelects": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom6_line_error": {
+ "geom": "line",
+"classed": "geom6_line_error",
+"aes": {
+"x": "iter",
+"y": "err"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom7_point_error": {
+ "geom": "point",
+"classed": "geom7_point_error",
+"aes": {
+"x": "iter",
+"y": "err",
+"clickSelects": "iter"
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#047857",
+"size":        3,
+"clickSelects": "iter",
+"help_clickSelects": "iter" 
+},
+"types": {
+"x": "numeric",
+"y": "numeric",
+"clickSelects": "integer",
+"PANEL": "integer",
+"group": "character"
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+} 
+},
+"time": {
+ "variable": "iter",
+"ms":     1000,
+"sequence": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12" ] 
+},
+"selectors": {
+ "type": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"showSelected": true,
+"selected": [ "a", "b", "mid" ],
+"levels": [ "a", "b", "mid" ],
+"update": [
+ "geom4_point_curve" 
+] 
+},
+"iter": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"clickSelects": true,
+"selected": "1",
+"levels": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12" ],
+"update": [
+ "geom3_segment_curve",
+"geom4_point_curve",
+"geom5_tallrect_error",
+"geom7_point_error" 
+] 
+} 
+},
+"plots": {
+ "curve": {
+ "panel_margin_lines":     0.27,
+"legend": {
+ "type": {
+ "guide": "legend",
+"geoms": "point",
+"title": "type",
+"class": "type",
+"selector": "type",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "9.6pt",
+"title_size": "12pt",
+"entries": [
+ {
+ "pointcolour": "#52525B",
+"pointshape":       19,
+"pointsize":        3,
+"pointstroke":      0.5,
+"label": "a" 
+},
+{
+ "pointcolour": "#18181B",
+"pointshape":       19,
+"pointsize":        3,
+"pointstroke":      0.5,
+"label": "b" 
+},
+{
+ "pointcolour": "#047857",
+"pointshape":       19,
+"pointsize":        3,
+"pointstroke":      0.5,
+"label": "mid" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        0,
+       1,
+       2,
+       3 
+] 
+],
+"y": [
+ [
+     -2.5,
+       0,
+     2.5,
+       5 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     -0.5,
+       0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3 
+] 
+],
+"y": [
+ [
+    -3.75,
+    -2.5,
+   -1.25,
+       0,
+    1.25,
+     2.5,
+    3.75,
+       5,
+    6.25 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+        0,
+       1,
+       2,
+       3 
+],
+"xlab": [
+ "0",
+"1",
+"2",
+"3" 
+],
+"xrange": [   -0.685,    3.385 ],
+"xline": false,
+"xticks": true,
+"y": [
+     -2.5,
+       0,
+     2.5,
+       5 
+],
+"ylab": [
+ "-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"yrange": [   -4.512,    6.752 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "x",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "f(x)",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "0",
+"1",
+"2",
+"3" 
+],
+"ylabs": [
+ "-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"title": "Bisection method: f(x) = x^2 - 4",
+"title_size": "14.4pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom1_hline_curve",
+"geom2_line_curve",
+"geom3_segment_curve",
+"geom4_point_curve" 
+] 
+},
+"error": {
+ "panel_margin_lines":     0.27,
+"legend": {},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12 
+] 
+],
+"y": [
+ [
+        0,
+     0.5,
+       1,
+     1.5 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+      0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3,
+     3.5,
+       4,
+     4.5,
+       5,
+     5.5,
+       6,
+     6.5,
+       7,
+     7.5,
+       8,
+     8.5,
+       9,
+     9.5,
+      10,
+    10.5,
+      11,
+    11.5,
+      12,
+    12.5 
+] 
+],
+"y": [
+ [
+        0,
+    0.25,
+     0.5,
+    0.75,
+       1,
+    1.25,
+     1.5,
+    1.75 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+        1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+      10,
+      11,
+      12 
+],
+"xlab": [
+ "1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12" 
+],
+"xrange": [     0.01,    12.99 ],
+"xline": false,
+"xticks": true,
+"y": [
+        0,
+     0.5,
+       1,
+     1.5 
+],
+"ylab": [
+ "0.0",
+"0.5",
+"1.0",
+"1.5" 
+],
+"yrange": [ -0.08647455, 1.837451 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "Iteration",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "|f(mid)|",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12" 
+],
+"ylabs": [
+ "0.0",
+"0.5",
+"1.0",
+"1.5" 
+],
+"title": "|f(mid)| by iteration",
+"title_size": "14.4pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom5_tallrect_error",
+"geom6_line_error",
+"geom7_point_error" 
+] 
+} 
+},
+"source": "https://github.com/AditiSah05/animint2-gsoc-tests/blob/main/medium-test.R",
+"title": "Bisection Method" 
+}
